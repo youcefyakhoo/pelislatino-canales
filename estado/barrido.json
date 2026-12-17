@@ -1,32 +1,32 @@
 {
   "api": "https://dramalive-api-08th.onrender.com",
-  "at": "2026-12-17T13:36:44.422Z",
-  "canales": 11695,
-  "nuevos": 19,
+  "at": "2026-12-17T22:21:34.792Z",
+  "canales": 11812,
+  "nuevos": 137,
   "quitados": 0,
   "sinId": 479,
   "recortados": 0,
   "grupos": 156,
   "shards": 205,
-  "version": "7c55f5f1",
-  "despertarMs": 37138,
-  "msBarrido": 126760,
+  "version": "709e34b1",
+  "despertarMs": 22103,
+  "msBarrido": 112537,
   "fallos": [],
   "salud": {
-    "canales": 13514,
-    "emiten": 1791,
-    "caidos": 11484,
-    "nunca": 239
+    "canales": 13650,
+    "emiten": 1789,
+    "caidos": 11621,
+    "nunca": 240
   },
-  "cobertura": 0.2145,
+  "cobertura": 0.2198,
   "externos": 0,
   "externosVivos": 0,
   "verificacion": {
-    "comprobados": 3088,
-    "emiten": 1576,
-    "noEmiten": 1496,
-    "desconocidos": 16,
+    "comprobados": 3091,
+    "emiten": 1567,
+    "noEmiten": 1509,
+    "desconocidos": 15,
     "agotado": true,
-    "segundos": 5441
+    "segundos": 5444
   }
 }
